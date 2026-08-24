@@ -175,7 +175,7 @@ A full screenshot of the dashboard is included as `dashboard_screenshot.png`.
 
 ```bash
 # Clone the repo
-git clone https://github.com/<Username>/manufacturing-defect-analytics.git
+git clone https://github.com/Ramadanma7moud/manufacturing-defect-analytics.git
 cd manufacturing-defect-analytics
 
 # Python environment
