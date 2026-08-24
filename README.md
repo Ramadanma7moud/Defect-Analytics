@@ -175,7 +175,7 @@ A full screenshot of the dashboard is included as `dashboard_screenshot.png`.
 
 ```bash
 # Clone the repo
-git clone https://github.com/<your-username>/manufacturing-defect-analytics.git
+git clone https://github.com/<Username>/manufacturing-defect-analytics.git
 cd manufacturing-defect-analytics
 
 # Python environment
@@ -186,6 +186,5 @@ jupyter notebook defect_analysis.ipynb
 mysql -u root -p < defect_analysis.sql
 ```
 
-Open `Manufacturing_Defect_Analytics.pptx` for the full walkthrough report,
-or `dashboard_screenshot.png` for a quick look at the Power BI dashboard.
+
 
